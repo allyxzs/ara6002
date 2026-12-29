@@ -1,0 +1,10 @@
+name: ara6002
+version: 0.1.0
+authors:
+  - allyxzs
+description: "My Neighborhood Organizer — Record of neighborhood streets, squares and services (ARA 6002, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6002:
+    main: src/main.cr

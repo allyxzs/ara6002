@@ -1,0 +1,33 @@
+{
+ "n": 6002,
+ "name": "My Neighborhood Organizer",
+ "function": "Record of neighborhood streets, squares and services",
+ "palette": "#ffc6ff",
+ "layout": "dial",
+ "port": 60020,
+ "defaults": [
+  56.0,
+  14.0,
+  2.0,
+  6.0
+ ],
+ "result": [
+  42.0,
+  7.0,
+  26.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (neighborhood landmarks)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M18 92 V44 l20-14 20 14 v48 M62 92 V34 l20-12 20 12 v58 M10 92 h100\" fill=\"none\" stroke=\"#ffc6ff\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"38\" cy=\"62\" r=\"4\" fill=\"#ffc6ff\"/><circle cx=\"82\" cy=\"54\" r=\"4\" fill=\"#ffc6ff\"/></svg>"
+}
